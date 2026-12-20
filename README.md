@@ -1,10 +1,7 @@
-### Hi there 👋
+# Hi, I'm Ahmad (Elahmady)
 
-- 🔭 I’m currently working on ... 
-- 🌱 I’m currently learning Data science
-- 👯 I’m looking to collaborate on projects related to ML/AI
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- ⚡ Fun fact: ...
--->
+I'm a mathematics lecturer and researcher at Hassan Usman Katsina Polytechnic.
+
+My research interests include mathematical modelling, epidemiology, AI, neural networks, PINNs, and DINNs, alongside numerical methods for stiff differential equations, including variable-step block BDF methods.
+
+**Interests:** numerical analysis · mathematical epidemiology · stiff differential equations · applied mathematics · educational technology
